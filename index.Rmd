@@ -1,0 +1,15 @@
+---
+title: "Victória Raspante Marques"
+image: "foto.png"
+links:
+  - label: GitHub
+    url: "https://github.com/victoria-raspante"
+  - label: Email
+    url: "mailto:victoria@aluno.ufsj.edu.br"
+  - label: Relatórios
+    url: "./relatorio/index.html"
+output:
+  postcards::jolla
+---
+
+Página dedicada a apresentação dos relatórios da disciplina EAIT do curso de Mestrado PPGTIC - 2026.2 | UFSJ
