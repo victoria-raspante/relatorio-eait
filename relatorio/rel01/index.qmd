@@ -25,11 +25,14 @@ execute:
   message: false
 ---
 
+
 ## 📌 Introdução
 
-**Descreva** o contexto da prática e sua importância.
+Descreva o contexto da prática e sua importância.
 
 > Exemplo: análise da variabilidade em experimentos físicos utilizando uma catapulta.
+
+
 
 ## 🎯 Objetivos
 
@@ -39,20 +42,14 @@ Descrever o objetivo principal da prática.
 
 ### Objetivos específicos
 
-- Coletar dados experimentais\
-- Aplicar estatística descritiva\
-- Construir gráficos\
-- Interpretar resultados
+- Coletar dados experimentais  
+- Aplicar estatística descritiva  
+- Construir gráficos  
+- Interpretar resultados  
 
-| Nome | Nota |
-|:--:|:--:|
-| Jair | X|
-| Wesley | Y |
+---
 
-
-------------------------------------------------------------------------
-
-## 📚 Fundamentação Teórica
+## 📚  Fundamentação Teórica
 
 Apresente os conceitos principais:
 
@@ -61,21 +58,23 @@ Apresente os conceitos principais:
 - Desvio padrão
 - Amostragem
 
-$$\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i$$
+$$
+\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i
+$$
 
-------------------------------------------------------------------------
+---
 
 ## ⚙️ Metodologia
 
-::: callout-note
+::: {.callout-note}
 Descreva como o experimento foi realizado.
 :::
 
-- Materiais utilizados\
-- Procedimento\
-- Número de repetições
+- Materiais utilizados  
+- Procedimento  
+- Número de repetições  
 
-------------------------------------------------------------------------
+---
 
 ## 🔍 Resultados e Discussão
 
@@ -102,45 +101,12 @@ Depois de inserido as informaçõe no arquivo **referencias.bib**, use:
 - Segundo @Rbasico2022
 - Tudo é um objeto em R [@Rbasico2022]
 
-### 📊 Análise de Dados
-
-- Dados não importados
+### 📊  Análise de Dados
 
 ```{r}
 distancia <- c(10.2, 9.8, 10.5, 10.1, 9.9, 10.3)
-plot(distancia)
+distancia
 ```
-
-- dados importados
-
-```{r}
-alfafa <- read.delim("/media/ben10/Backup/BEN_PROJ_GIT/relatorio-eait/dados/alfafa.txt")
-alfafa
-```
-
-De acordo com os dados a média da produção de alfafa é `r mean(alfafa$PROD)` kg/ha.
-
-- Usando deepseek:
-
-```{r}
-library(knitr)
-library(kableExtra)
-
-alfafa <- read.delim("/media/ben10/Backup/BEN_PROJ_GIT/relatorio-eait/dados/alfafa.txt")
-
-# Tabela básica
-kable(alfafa, caption = "Dados da Alfafa")
-
-# Tabela mais elaborada com kableExtra
-kable(alfafa, 
-      caption = "Dados da Alfafa",
-      booktabs = TRUE,
-      align = "c") %>%
-  kable_styling(bootstrap_options = c("striped", "hover", "condensed"),
-                full_width = FALSE) %>%
-  scroll_box(width = "100%", height = "400px")
-```
-
 
 ## 🧠 Considerações finais
 
